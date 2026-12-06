@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-07",
+  "category": "policy",
+  "article_count": 129,
+  "source_count": 8,
+  "matched_count": 129,
+  "top_entities": [
+    {
+      "name": "Legislation",
+      "count": 71
+    },
+    {
+      "name": "Regulation",
+      "count": 71
+    },
+    {
+      "name": "ConsumerRights",
+      "count": 39
+    },
+    {
+      "name": "ExecutiveOrder",
+      "count": 29
+    },
+    {
+      "name": "JudicialRuling",
+      "count": 25
+    },
+    {
+      "name": "Platform",
+      "count": 20
+    },
+    {
+      "name": "FinancialRegulation",
+      "count": 12
+    },
+    {
+      "name": "LaborPolicy",
+      "count": 8
+    },
+    {
+      "name": "Privacy",
+      "count": 8
+    },
+    {
+      "name": "TermsChange",
+      "count": 4
+    },
+    {
+      "name": "EnvironmentalPolicy",
+      "count": 3
+    }
+  ],
+  "sources": {
+    "TechCrunch Policy": 12,
+    "The Hill": 78,
+    "The Verge": 15,
+    "White House Presidential Actions": 2,
+    "EFF Updates": 3,
+    "UK Parliament Bills": 13,
+    "SEC Press Releases": 2,
+    "GovInfo Bills": 4
+  },
+  "generated_at": "2026-12-06T16:39:14.086014+00:00"
+}
